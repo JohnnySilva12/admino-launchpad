@@ -7,28 +7,27 @@ const Footer = () => {
           <div>
             <h3 className="text-xl font-bold mb-4">Admino Advanced Formula</h3>
             <p className="text-primary-foreground/70 text-sm leading-relaxed">
-              Suplemento desenvolvido com os mais altos padrões de qualidade para 
-              promover sua saúde e bem-estar de forma natural e eficaz.
+              Supplement developed with the highest quality standards to 
+              promote your health and well-being naturally and effectively.
             </p>
           </div>
           
           <div>
-            <h4 className="font-semibold mb-4">Links Rápidos</h4>
+            <h4 className="font-semibold mb-4">Quick Links</h4>
             <ul className="space-y-2 text-sm text-primary-foreground/70">
-              <li><a href="#beneficios" className="hover:text-primary-foreground transition-colors">Benefícios</a></li>
-              <li><a href="#depoimentos" className="hover:text-primary-foreground transition-colors">Depoimentos</a></li>
-              <li><a href="#comprar" className="hover:text-primary-foreground transition-colors">Comprar</a></li>
-              <li><a href="#" className="hover:text-primary-foreground transition-colors">Contato</a></li>
+              <li><a href="#benefits" className="hover:text-primary-foreground transition-colors">Benefits</a></li>
+              <li><a href="#testimonials" className="hover:text-primary-foreground transition-colors">Testimonials</a></li>
+              <li><a href="#buy" className="hover:text-primary-foreground transition-colors">Buy Now</a></li>
+              <li><a href="#" className="hover:text-primary-foreground transition-colors">Contact</a></li>
             </ul>
           </div>
           
           <div>
-            <h4 className="font-semibold mb-4">Atendimento</h4>
+            <h4 className="font-semibold mb-4">Customer Service</h4>
             <ul className="space-y-2 text-sm text-primary-foreground/70">
-              <li>SAC: 0800 123 4567</li>
-              <li>WhatsApp: (11) 99999-9999</li>
-              <li>contato@admino.com.br</li>
-              <li>Seg a Sex, 9h às 18h</li>
+              <li>Toll-Free: 1-800-123-4567</li>
+              <li>support@admino.com</li>
+              <li>Mon to Fri, 9am to 6pm EST</li>
             </ul>
           </div>
         </div>
@@ -37,36 +36,36 @@ const Footer = () => {
         <div className="border-t border-primary-foreground/20 pt-8">
           <div className="bg-primary-foreground/5 rounded-xl p-6 mb-8">
             <h4 className="font-semibold text-sm mb-3 text-secondary">
-              ⚠️ Aviso Legal e Termos de Uso
+              ⚠️ Legal Disclaimer and Terms of Use
             </h4>
             <p className="text-xs text-primary-foreground/60 leading-relaxed mb-4">
-              <strong>ADVERTÊNCIA:</strong> Este produto é um suplemento alimentar e não substitui 
-              uma alimentação equilibrada e hábitos de vida saudáveis. Os resultados podem variar 
-              de pessoa para pessoa. Não se destina a diagnosticar, tratar, curar ou prevenir 
-              qualquer doença. Consulte sempre um médico ou nutricionista antes de iniciar 
-              qualquer suplementação, especialmente se estiver grávida, amamentando, tomando 
-              medicamentos ou tiver alguma condição de saúde pré-existente.
+              <strong>WARNING:</strong> This product is a dietary supplement and does not replace 
+              a balanced diet and healthy lifestyle habits. Results may vary 
+              from person to person. It is not intended to diagnose, treat, cure, or prevent 
+              any disease. Always consult a doctor or nutritionist before starting 
+              any supplementation, especially if you are pregnant, breastfeeding, taking 
+              medications, or have any pre-existing health condition.
             </p>
             <p className="text-xs text-primary-foreground/60 leading-relaxed mb-4">
-              <strong>TERMOS DE USO:</strong> Ao adquirir este produto, você concorda com nossos 
-              termos e condições de venda. Os depoimentos apresentados são de clientes reais, 
-              porém os resultados individuais podem variar. As imagens são meramente ilustrativas. 
-              Produto registrado conforme legislação sanitária vigente.
+              <strong>TERMS OF USE:</strong> By purchasing this product, you agree to our 
+              terms and conditions of sale. The testimonials presented are from real customers, 
+              however individual results may vary. Images are for illustrative purposes only. 
+              Product registered in accordance with current health regulations.
             </p>
             <p className="text-xs text-primary-foreground/60 leading-relaxed">
-              <strong>CONTRAINDICAÇÕES:</strong> Não recomendado para menores de 18 anos, 
-              gestantes, lactantes e pessoas com hipersensibilidade aos componentes da fórmula. 
-              Mantenha fora do alcance de crianças. Armazenar em local fresco e seco.
+              <strong>CONTRAINDICATIONS:</strong> Not recommended for individuals under 18 years of age, 
+              pregnant or breastfeeding women, and people with hypersensitivity to the formula's components. 
+              Keep out of reach of children. Store in a cool, dry place.
             </p>
           </div>
 
           {/* Copyright */}
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-primary-foreground/50">
-            <p>© 2024 Admino Advanced Formula. Todos os direitos reservados.</p>
+            <p>© 2024 Admino Advanced Formula. All rights reserved.</p>
             <div className="flex gap-6">
-              <a href="#" className="hover:text-primary-foreground transition-colors">Política de Privacidade</a>
-              <a href="#" className="hover:text-primary-foreground transition-colors">Termos de Serviço</a>
-              <a href="#" className="hover:text-primary-foreground transition-colors">Trocas e Devoluções</a>
+              <a href="#" className="hover:text-primary-foreground transition-colors">Privacy Policy</a>
+              <a href="#" className="hover:text-primary-foreground transition-colors">Terms of Service</a>
+              <a href="#" className="hover:text-primary-foreground transition-colors">Returns & Refunds</a>
             </div>
           </div>
         </div>

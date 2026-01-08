@@ -2,63 +2,63 @@ import { Star, Quote } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Maria Silva",
-    location: "São Paulo, SP",
+    name: "Mary Smith",
+    location: "New York, NY",
     rating: 5,
-    text: "Depois de 2 semanas usando Admino, minha disposição mudou completamente. Acordo com energia e mantenho o foco o dia todo. Recomendo demais!",
+    text: "After 2 weeks of using Admino, my energy completely changed. I wake up energized and stay focused all day. Highly recommend!",
     avatar: "M",
   },
   {
-    name: "Carlos Santos",
-    location: "Rio de Janeiro, RJ",
+    name: "Charles Williams",
+    location: "Los Angeles, CA",
     rating: 5,
-    text: "Como empresário, preciso estar sempre em alta performance. Admino me ajuda a manter a clareza mental e energia que preciso para liderar minha equipe.",
+    text: "As a business owner, I need to always be at peak performance. Admino helps me maintain the mental clarity and energy I need to lead my team.",
     avatar: "C",
   },
   {
-    name: "Ana Oliveira",
-    location: "Belo Horizonte, MG",
+    name: "Anna Johnson",
+    location: "Chicago, IL",
     rating: 5,
-    text: "Eu era muito cética, mas os resultados falam por si. Minha imunidade melhorou muito e não fico mais gripada toda hora como antes.",
+    text: "I was very skeptical, but the results speak for themselves. My immunity has improved so much and I no longer get sick all the time like before.",
     avatar: "A",
   },
   {
-    name: "Roberto Lima",
-    location: "Curitiba, PR",
+    name: "Robert Davis",
+    location: "Miami, FL",
     rating: 5,
-    text: "Tenho 58 anos e Admino me devolveu a vitalidade que eu achava que tinha perdido. Minha esposa também começou a tomar e está amando.",
+    text: "I'm 58 years old and Admino gave me back the vitality I thought I had lost. My wife also started taking it and she loves it.",
     avatar: "R",
   },
   {
-    name: "Juliana Costa",
-    location: "Salvador, BA",
+    name: "Julia Miller",
+    location: "Seattle, WA",
     rating: 5,
-    text: "O melhor suplemento que já usei! A fórmula realmente funciona e a diferença na minha qualidade de vida é impressionante.",
+    text: "The best supplement I've ever used! The formula really works and the difference in my quality of life is impressive.",
     avatar: "J",
   },
   {
-    name: "Fernando Souza",
-    location: "Porto Alegre, RS",
+    name: "Fernando Garcia",
+    location: "Houston, TX",
     rating: 5,
-    text: "Comprei para testar e já estou no terceiro frasco. A diferença na minha energia durante os treinos é absurda. Super recomendo!",
+    text: "I bought it to try and I'm already on my third bottle. The difference in my energy during workouts is amazing. Super recommend!",
     avatar: "F",
   },
 ];
 
 const Testimonials = () => {
   return (
-    <section id="depoimentos" className="py-24 bg-background">
+    <section id="testimonials" className="py-24 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <span className="inline-block px-4 py-2 bg-accent text-accent-foreground rounded-full text-sm font-medium mb-4">
-            Depoimentos Reais
+            Real Testimonials
           </span>
           <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-4">
-            O Que Nossos Clientes Dizem
+            What Our Customers Say
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Milhares de pessoas já transformaram sua saúde com Admino Advanced Formula. 
-            Veja o que elas têm a dizer.
+            Thousands of people have already transformed their health with Admino Advanced Formula. 
+            See what they have to say.
           </p>
         </div>
 
