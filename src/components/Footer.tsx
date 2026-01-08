@@ -2,38 +2,8 @@ const Footer = () => {
   return (
     <footer className="bg-foreground text-primary-foreground py-12">
       <div className="container mx-auto px-4">
-        {/* Main footer content */}
-        <div className="grid md:grid-cols-3 gap-8 mb-12">
-          <div>
-            <h3 className="text-xl font-bold mb-4">Admino Advanced Formula</h3>
-            <p className="text-primary-foreground/70 text-sm leading-relaxed">
-              Supplement developed with the highest quality standards to 
-              promote your health and well-being naturally and effectively.
-            </p>
-          </div>
-          
-          <div>
-            <h4 className="font-semibold mb-4">Quick Links</h4>
-            <ul className="space-y-2 text-sm text-primary-foreground/70">
-              <li><a href="#benefits" className="hover:text-primary-foreground transition-colors">Benefits</a></li>
-              <li><a href="#testimonials" className="hover:text-primary-foreground transition-colors">Testimonials</a></li>
-              <li><a href="#buy" className="hover:text-primary-foreground transition-colors">Buy Now</a></li>
-              <li><a href="#" className="hover:text-primary-foreground transition-colors">Contact</a></li>
-            </ul>
-          </div>
-          
-          <div>
-            <h4 className="font-semibold mb-4">Customer Service</h4>
-            <ul className="space-y-2 text-sm text-primary-foreground/70">
-              <li>Toll-Free: 1-800-123-4567</li>
-              <li>support@admino.com</li>
-              <li>Mon to Fri, 9am to 6pm EST</li>
-            </ul>
-          </div>
-        </div>
-
         {/* Legal section */}
-        <div className="border-t border-primary-foreground/20 pt-8">
+        <div>
           <div className="bg-primary-foreground/5 rounded-xl p-6 mb-8">
             <h4 className="font-semibold text-sm mb-3 text-secondary">
               ⚠️ Legal Disclaimer and Terms of Use
