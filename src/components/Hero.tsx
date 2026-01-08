@@ -58,14 +58,11 @@ const Hero = () => {
               </div>
             </div>
 
-            {/* CTA buttons */}
-            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-in-delay">
+            {/* CTA button */}
+            <div className="flex justify-center lg:justify-start animate-fade-in-delay">
               <a href="#buy" className="btn-cta group">
                 Try It Now
                 <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
-              </a>
-              <a href="#benefits" className="btn-outline-hero">
-                Explore Benefits
               </a>
             </div>
 
