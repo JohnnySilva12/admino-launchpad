@@ -3,50 +3,50 @@ import { Zap, Shield, Brain, Heart, Leaf, Sun } from "lucide-react";
 const benefits = [
   {
     icon: Zap,
-    title: "Energia Duradoura",
-    description: "Sinta-se mais disposto durante todo o dia com nossa fórmula de liberação gradual.",
+    title: "Lasting Energy",
+    description: "Feel more energized throughout the day with our gradual-release formula.",
   },
   {
     icon: Shield,
-    title: "Sistema Imunológico",
-    description: "Fortalece suas defesas naturais com vitaminas e minerais essenciais.",
+    title: "Immune System",
+    description: "Strengthens your natural defenses with essential vitamins and minerals.",
   },
   {
     icon: Brain,
-    title: "Clareza Mental",
-    description: "Melhore seu foco e concentração para um desempenho cognitivo superior.",
+    title: "Mental Clarity",
+    description: "Improve your focus and concentration for superior cognitive performance.",
   },
   {
     icon: Heart,
-    title: "Saúde Cardiovascular",
-    description: "Nutrientes que apoiam a saúde do seu coração e circulação.",
+    title: "Cardiovascular Health",
+    description: "Nutrients that support your heart health and circulation.",
   },
   {
     icon: Leaf,
     title: "100% Natural",
-    description: "Ingredientes de origem natural, sem aditivos artificiais ou conservantes.",
+    description: "Naturally sourced ingredients with no artificial additives or preservatives.",
   },
   {
     icon: Sun,
-    title: "Bem-estar Geral",
-    description: "Uma sensação de vitalidade e disposição que transforma seu dia a dia.",
+    title: "Overall Well-being",
+    description: "A sense of vitality and energy that transforms your daily life.",
   },
 ];
 
 const Benefits = () => {
   return (
-    <section id="beneficios" className="section-gradient py-24">
+    <section id="benefits" className="section-gradient py-24">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <span className="inline-block px-4 py-2 bg-accent text-accent-foreground rounded-full text-sm font-medium mb-4">
-            Por que escolher Admino?
+            Why Choose Admino?
           </span>
           <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-4">
-            Benefícios que Você Sente
+            Benefits You Can Feel
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Nossa fórmula exclusiva foi desenvolvida para proporcionar resultados 
-            reais que você percebe no seu dia a dia.
+            Our exclusive formula was developed to deliver real results 
+            that you notice in your daily life.
           </p>
         </div>
 
