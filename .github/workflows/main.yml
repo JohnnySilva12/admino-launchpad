@@ -8,7 +8,6 @@ const Hero = () => {
       {/* Background image */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${heroBackground})` }}
       />
       {/* Dark overlay for text visibility */}
       <div className="absolute inset-0 bg-black/60" />
