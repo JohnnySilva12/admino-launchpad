@@ -62,7 +62,20 @@ const Hero = () => {
 
             {/* CTA button */}
             <div className="flex justify-center animate-fade-in-delay">
-              <a href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#aff=JohnnySilva1" target="_blank" rel="noopener noreferrer" className="btn-cta group">
+              <a 
+                href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#aff=JohnnySilva1" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="btn-cta group"
+                onClick={() => {
+                  const w = window as typeof window & { gtag?: (...args: unknown[]) => void };
+                  if (w.gtag) {
+                    w.gtag('event', 'conversion', {
+                      'send_to': 'AW-17690076155/n9JUCIbO-98bEPvHpPNB'
+                    });
+                  }
+                }}
+              >
                 Try It Now
                 <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </a>
