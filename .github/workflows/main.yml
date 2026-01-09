@@ -1,4 +1,4 @@
-name: Build and Test
+name: Build and Deploy Vite/Next.js App to HostGator via FTP
 
 on:
   push:
