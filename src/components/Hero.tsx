@@ -4,14 +4,20 @@ import heroBackground from "@/assets/hero-background.webp";
 
 const Hero = () => {
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden">
-      {/* Background image */}
-      <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${heroBackground})` }}
+    <section 
+      className="relative flex items-center overflow-hidden"
+      style={{ minHeight: 'calc(100vh - env(safe-area-inset-bottom))' }}
+    >
+      {/* Background image - using img for better Safari/iOS compatibility */}
+      <img 
+        src={heroBackground}
+        alt=""
+        aria-hidden="true"
+        className="absolute inset-0 w-full h-full object-cover"
+        style={{ objectPosition: 'center' }}
       />
       {/* Dark overlay for text visibility */}
-      <div className="absolute inset-0 bg-black/60" />
+      <div className="absolute inset-0 bg-black/60" style={{ WebkitBackfaceVisibility: 'hidden' }} />
       <div className="container mx-auto px-4 py-20 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Text content */}
