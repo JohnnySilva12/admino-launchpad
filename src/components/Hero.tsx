@@ -67,7 +67,7 @@ const Hero = () => {
             </div>
 
             {/* CTA button */}
-            <div className="flex justify-center animate-fade-in-delay">
+            <div className="flex justify-center lg:justify-center animate-fade-in-delay w-full">
               <a 
                 href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#aff=JohnnySilva1" 
                 target="_blank" 
@@ -82,7 +82,7 @@ const Hero = () => {
                   }
                 }}
               >
-                BUY NOW
+                CHECK IT OUT HERE
                 <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </a>
             </div>
