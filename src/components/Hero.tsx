@@ -40,8 +40,7 @@ const Hero = () => {
 
             {/* Main headline */}
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-primary-foreground mb-6 leading-tight animate-fade-in">
-              Transform Your Health with{" "}
-              <span className="text-gradient-gold">Admino Advanced Formula</span>
+              <span className="text-gradient-gold">Discover the Scientific Breakthrough</span>
             </h1>
 
             {/* Subheadline */}
