@@ -1,5 +1,6 @@
 import { Shield, Zap, Heart, ArrowRight } from "lucide-react";
 import heroBackground from "@/assets/hero-background.webp";
+import capsulesImage from "@/assets/capsules-image.webp";
 
 const Hero = () => {
   return (
@@ -18,11 +19,10 @@ const Hero = () => {
       {/* Dark overlay for text visibility */}
       <div className="absolute inset-0 bg-black/60" style={{ WebkitBackfaceVisibility: 'hidden' }} />
       <div className="container mx-auto px-4 py-20 relative z-10">
-        <div className="max-w-4xl mx-auto">
+        <div className="grid lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
           {/* Text content */}
-          <div className="text-center">
-            {/* Trust badges */}
-            <div className="flex flex-wrap justify-center gap-3 mb-8 animate-fade-in">
+          <div className="text-center lg:text-left">
+            <div className="flex flex-wrap justify-center lg:justify-start gap-3 mb-8 animate-fade-in">
               <span className="badge-trust">
                 <Shield className="w-4 h-4" />
                 100% Natural
@@ -43,12 +43,12 @@ const Hero = () => {
             </h1>
 
             {/* Subheadline */}
-            <p className="text-xl md:text-2xl text-primary-foreground/80 mb-8 max-w-2xl mx-auto animate-fade-in-delay">
+            <p className="text-xl md:text-2xl text-primary-foreground/80 mb-8 max-w-2xl mx-auto lg:mx-0 animate-fade-in-delay">
               See how Dr. Shallenberger's breakthrough is helping thousands of seniors reclaim the strength and energy they had decades ago.
             </p>
 
             {/* Benefits list */}
-            <div className="flex flex-wrap justify-center gap-6 mb-10 text-primary-foreground/90 animate-fade-in-delay">
+            <div className="flex flex-wrap justify-center lg:justify-start gap-6 mb-10 text-primary-foreground/90 animate-fade-in-delay">
               <div className="flex items-center gap-2">
                 <div className="w-2 h-2 rounded-full bg-secondary" />
                 <span>More Energy</span>
@@ -64,7 +64,7 @@ const Hero = () => {
             </div>
 
             {/* CTA button */}
-            <div className="flex justify-center lg:justify-center animate-fade-in-delay w-full">
+            <div className="flex justify-center lg:justify-start animate-fade-in-delay w-full">
               <a 
                 href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#aff=JohnnySilva1" 
                 target="_blank" 
@@ -86,7 +86,7 @@ const Hero = () => {
 
             {/* Social proof */}
             <div className="mt-12 pt-8 border-t border-primary-foreground/10 animate-fade-in-delay">
-              <div className="flex flex-wrap justify-center gap-8">
+              <div className="flex flex-wrap justify-center lg:justify-start gap-8">
                 <div className="text-center">
                   <div className="text-3xl font-bold text-secondary">+50,000</div>
                   <div className="text-sm text-primary-foreground/70">Happy Customers</div>
@@ -101,6 +101,15 @@ const Hero = () => {
                 </div>
               </div>
             </div>
+          </div>
+
+          {/* Capsules image */}
+          <div className="hidden lg:flex justify-center items-center animate-fade-in">
+            <img 
+              src={capsulesImage}
+              alt="Natural supplement capsules in a basket with herbs and spices"
+              className="w-full max-w-md rounded-2xl shadow-2xl object-cover"
+            />
           </div>
         </div>
       </div>
