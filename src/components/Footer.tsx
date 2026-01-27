@@ -9,12 +9,7 @@ const Footer = () => {
               ⚠️ Legal Disclaimer and Terms of Use
             </h4>
             <p className="text-xs text-primary-foreground/60 leading-relaxed mb-4">
-              <strong>WARNING:</strong> This product is a dietary supplement and does not replace 
-              a balanced diet and healthy lifestyle habits. Results may vary 
-              from person to person. It is not intended to diagnose, treat, cure, or prevent 
-              any disease. Always consult a doctor or nutritionist before starting 
-              any supplementation, especially if you are pregnant, breastfeeding, taking 
-              medications, or have any pre-existing health condition.
+              <strong>WARNING:</strong> These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure or prevent any disease.
             </p>
             <p className="text-xs text-primary-foreground/60 leading-relaxed mb-4">
               <strong>TERMS OF USE:</strong> By purchasing this product, you agree to our 
