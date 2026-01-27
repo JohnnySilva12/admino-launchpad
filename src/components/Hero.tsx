@@ -44,8 +44,7 @@ const Hero = () => {
 
             {/* Subheadline */}
             <p className="text-xl md:text-2xl text-primary-foreground/80 mb-8 max-w-2xl mx-auto animate-fade-in-delay">
-              The advanced formula that combines the best nutrients to boost 
-              your immunity, increase your energy, and improve your overall well-being.
+              See how Dr. Shallenberger's breakthrough is helping thousands of seniors reclaim the strength and energy they had decades ago.
             </p>
 
             {/* Benefits list */}
