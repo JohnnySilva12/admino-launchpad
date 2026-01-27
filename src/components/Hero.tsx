@@ -16,10 +16,18 @@ const Hero = () => {
         className="absolute inset-0 w-full h-full object-cover"
         style={{ objectPosition: 'center' }}
       />
+      {/* Capsules image integrated in background - right side */}
+      <img 
+        src={capsulesImage}
+        alt=""
+        aria-hidden="true"
+        className="absolute right-0 bottom-0 w-1/2 lg:w-2/5 h-auto object-contain opacity-40 lg:opacity-60"
+        style={{ maxHeight: '80%' }}
+      />
       {/* Dark overlay for text visibility */}
-      <div className="absolute inset-0 bg-black/60" style={{ WebkitBackfaceVisibility: 'hidden' }} />
+      <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/60 to-black/30" style={{ WebkitBackfaceVisibility: 'hidden' }} />
       <div className="container mx-auto px-4 py-20 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
+        <div className="max-w-4xl">
           {/* Text content */}
           <div className="text-center lg:text-left">
             <div className="flex flex-wrap justify-center lg:justify-start gap-3 mb-8 animate-fade-in">
@@ -101,15 +109,6 @@ const Hero = () => {
                 </div>
               </div>
             </div>
-          </div>
-
-          {/* Capsules image */}
-          <div className="hidden lg:flex justify-center items-center animate-fade-in">
-            <img 
-              src={capsulesImage}
-              alt="Natural supplement capsules in a basket with herbs and spices"
-              className="w-full max-w-md rounded-2xl shadow-2xl object-cover"
-            />
           </div>
         </div>
       </div>
