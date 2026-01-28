@@ -27,13 +27,18 @@ const Hero = () => {
             </p>
 
             {/* Main headline */}
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-primary-foreground mb-6 leading-tight animate-fade-in">
-              <span className="text-gradient-gold">Discover the Scientific Breakthrough</span>
+            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-primary-foreground mb-4 leading-tight animate-fade-in">
+              <span className="text-gradient-gold">- Nutritional Support for a Healthy Lifestyle</span>
             </h1>
 
-            {/* Subheadline */}
+            {/* Subtitle */}
+            <h2 className="text-2xl md:text-3xl font-semibold text-primary-foreground/90 mb-6 animate-fade-in">
+              A Natural Alternative for Your Well-being
+            </h2>
+
+            {/* Description */}
             <p className="text-xl md:text-2xl text-primary-foreground/80 mb-8 max-w-2xl mx-auto lg:mx-0 animate-fade-in-delay">
-              See how Dr. Shallenberger's breakthrough is helping thousands of seniors reclaim the strength and energy they had decades ago.
+              - Discover how an essential amino acid supplement can support your vitality and strength as you age.
             </p>
 
             {/* Benefits list */}
@@ -68,7 +73,7 @@ const Hero = () => {
                   }
                 }}
               >
-                CHECK IT OUT HERE
+                View Exclusive Offer Now
                 <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
               </a>
             </div>
