@@ -22,20 +22,9 @@ const Hero = () => {
         <div className="grid lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
           {/* Text content */}
           <div className="text-center lg:text-left">
-            <div className="flex flex-wrap justify-center lg:justify-start gap-3 mb-8 animate-fade-in">
-              <span className="badge-trust">
-                <Shield className="w-4 h-4" />
-                100% Natural
-              </span>
-              <span className="badge-trust">
-                <Zap className="w-4 h-4" />
-                Fast Absorption
-              </span>
-              <span className="badge-trust">
-                <Heart className="w-4 h-4" />
-                Clinically Tested
-              </span>
-            </div>
+            <p className="text-sm text-white mb-8 animate-fade-in">
+              - Please note that some of the links on this website are affiliate links and we earn a commission if you choose to make a purchase, with zero additional cost for you.
+            </p>
 
             {/* Main headline */}
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-primary-foreground mb-6 leading-tight animate-fade-in">
