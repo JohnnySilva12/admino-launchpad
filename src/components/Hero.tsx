@@ -28,7 +28,7 @@ const Hero = () => {
 
             {/* Main headline */}
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-primary-foreground mb-4 leading-tight animate-fade-in">
-              <span className="text-gradient-gold">- Nutritional Support for a Healthy Lifestyle</span>
+              <span className="text-gradient-gold">Nutritional Support for a Healthy Lifestyle</span>
             </h1>
 
             {/* Subtitle */}
@@ -78,23 +78,6 @@ const Hero = () => {
               </a>
             </div>
 
-            {/* Social proof */}
-            <div className="mt-12 pt-8 border-t border-primary-foreground/10 animate-fade-in-delay">
-              <div className="flex flex-wrap justify-center lg:justify-start gap-8">
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-secondary">+50,000</div>
-                  <div className="text-sm text-primary-foreground/70">Happy Customers</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-secondary">4.9/5</div>
-                  <div className="text-sm text-primary-foreground/70">Average Rating</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-secondary">98%</div>
-                  <div className="text-sm text-primary-foreground/70">Would Recommend</div>
-                </div>
-              </div>
-            </div>
           </div>
 
           {/* Capsules image */}
