@@ -1,6 +1,6 @@
 import { Shield, Zap, Heart, ArrowRight } from "lucide-react";
 import heroBackground from "@/assets/hero-background.webp";
-import productBottle from "@/assets/product-bottle-hero.jpg";
+import productBottle from "@/assets/product-bottle-hero.png";
 
 const Hero = () => {
   return (
