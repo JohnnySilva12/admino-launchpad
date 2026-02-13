@@ -1,6 +1,6 @@
 import { Shield, Zap, Heart, ArrowRight } from "lucide-react";
 import heroBackground from "@/assets/hero-background.webp";
-import capsulesImage from "@/assets/capsules-image.webp";
+import productBottle from "@/assets/product-bottle-hero.png";
 
 const Hero = () => {
   return (
@@ -83,9 +83,9 @@ const Hero = () => {
           {/* Capsules image */}
           <div className="hidden lg:flex justify-center items-center animate-fade-in">
             <img 
-              src={capsulesImage}
-              alt="Natural supplement capsules in a basket with herbs and spices"
-              className="w-full max-w-md rounded-2xl shadow-2xl object-cover"
+              src={productBottle}
+              alt="Advanced Amino Formula supplement bottle with money-back guarantee badge"
+              className="w-full max-w-md object-contain"
             />
           </div>
         </div>
