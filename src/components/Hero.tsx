@@ -28,7 +28,7 @@ const Hero = () => {
 
             {/* Main headline */}
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-primary-foreground mb-4 leading-tight animate-fade-in">
-              <span className="text-gradient-gold">The breakthrough discovery by Dr. Frank Shallenberger</span>
+              <span className="text-gradient-gold">Developed by a Pioneer in Regenerative Medicine</span>
             </h1>
 
             {/* Subtitle */}
