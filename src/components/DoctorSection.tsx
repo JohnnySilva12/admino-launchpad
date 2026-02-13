@@ -1,16 +1,26 @@
 import drFrank from "@/assets/dr-frank.webp";
+import sectionBg from "@/assets/doctor-section-bg.webp";
 
 const DoctorSection = () => {
   return (
-    <section className="bg-background py-20">
-      <div className="container mx-auto px-4">
-        <h2 className="text-3xl md:text-5xl font-bold text-foreground text-center mb-16">
-          Meet Dr. Frank Shallenberger
+    <section className="relative py-20 overflow-hidden">
+      {/* Background image */}
+      <img
+        src={sectionBg}
+        alt=""
+        aria-hidden="true"
+        className="absolute inset-0 w-full h-full object-cover"
+      />
+      <div className="absolute inset-0 bg-black/70" />
+
+      <div className="container mx-auto px-4 relative z-10">
+        <h2 className="text-3xl md:text-5xl font-bold text-center mb-16">
+          <span className="text-gradient-gold">Meet Dr. Frank Shallenberger</span>
         </h2>
         <div className="grid md:grid-cols-2 gap-12 items-center max-w-5xl mx-auto">
           <div>
-            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-              With over 40 years of clinical practice, Dr. Frank Shallenberger is a world-renowned pioneer in anti-aging and vital health. He developed the Advanced Amino Formula specifically for his patients who struggled to maintain strength and energy through traditional protein sources.
+            <p className="text-lg md:text-xl text-primary-foreground/80 leading-relaxed">
+              With over 40 years of clinical practice, Dr. Frank Shallenberger is a world-renowned pioneer in anti-aging and vital health. He developed the <span className="text-gradient-gold font-semibold">Advanced Amino Formula</span> specifically for his patients who struggled to maintain strength and energy through traditional protein sources.
             </p>
           </div>
           <div className="flex justify-center">
