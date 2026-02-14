@@ -58,7 +58,7 @@ const Hero = () => {
             </div>
 
             {/* Read below button */}
-            <div className="flex justify-center lg:justify-start animate-fade-in-delay">
+            <div className="flex justify-center animate-fade-in-delay">
               <button
                 onClick={() => {
                   const doctorSection = document.querySelector('section:nth-of-type(2)');
