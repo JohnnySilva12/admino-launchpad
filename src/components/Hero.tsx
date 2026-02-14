@@ -1,4 +1,4 @@
-import { Shield, Zap, Heart, ArrowRight } from "lucide-react";
+import { Shield, Zap, Heart } from "lucide-react";
 import heroBackground from "@/assets/hero-background.webp";
 import productBottle from "@/assets/product-bottle-hero.png";
 
@@ -57,26 +57,6 @@ const Hero = () => {
               </div>
             </div>
 
-            {/* CTA button */}
-            <div className="flex justify-center lg:justify-start animate-fade-in-delay w-full">
-              <a 
-                href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#aff=JohnnySilva1" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                className="btn-cta group"
-                onClick={() => {
-                  const w = window as typeof window & { gtag?: (...args: unknown[]) => void };
-                  if (w.gtag) {
-                    w.gtag('event', 'conversion', {
-                      'send_to': 'AW-17690076155/n9JUCIbO-98bEPvHpPNB'
-                    });
-                  }
-                }}
-              >
-                View Exclusive Offer Now
-                <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
-              </a>
-            </div>
 
           </div>
 
