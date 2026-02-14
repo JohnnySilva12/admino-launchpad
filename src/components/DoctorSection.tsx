@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Play } from "lucide-react";
 import drFrank from "@/assets/dr-frank.webp";
 import sectionBg from "@/assets/doctor-section-bg.webp";
 
@@ -37,7 +37,7 @@ const DoctorSection = () => {
         </div>
 
         {/* CTA Button */}
-        <div className="flex justify-center mt-12">
+        <div className="flex flex-col sm:flex-row justify-center gap-4 mt-12">
           <a
             href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#aff=JohnnySilva1"
             target="_blank"
@@ -54,6 +54,15 @@ const DoctorSection = () => {
           >
             View Exclusive Offer Now
             <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
+          </a>
+          <a
+            href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/VSL-V1.htm"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center px-8 py-4 text-lg font-semibold rounded-full border-2 border-secondary text-secondary hover:bg-secondary hover:text-secondary-foreground transition-all duration-300 group"
+          >
+            <Play className="w-5 h-5 mr-2" />
+            Watch Dr. Shallenberger's Presentation
           </a>
         </div>
       </div>
