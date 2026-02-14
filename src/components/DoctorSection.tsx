@@ -22,6 +22,9 @@ const DoctorSection = () => {
             <p className="text-lg md:text-xl text-primary-foreground/80 leading-relaxed">
               With over 40 years of clinical practice, Dr. Frank Shallenberger is a world-renowned pioneer in anti-aging and vital health. He developed the <span className="text-gradient-gold font-semibold">Advanced Amino Formula</span> specifically for his patients who struggled to maintain strength and energy through traditional protein sources.
             </p>
+            <p className="text-lg md:text-xl text-primary-foreground/80 leading-relaxed mt-6">
+              Rather than using low-quality fillers, Dr. Shallenberger's formula focuses on supporting muscle health and vitality with a simple mission: to help you stay active, strong and independent at any age.
+            </p>
           </div>
           <div className="flex justify-center">
             <img
