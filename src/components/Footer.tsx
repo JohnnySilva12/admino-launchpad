@@ -11,8 +11,11 @@ const Footer = () => {
             <p className="text-xs text-primary-foreground/60 leading-relaxed mb-4">
               <strong>WARNING:</strong> These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure or prevent any disease.
             </p>
-            <p className="text-xs text-primary-foreground/60 leading-relaxed">
+            <p className="text-xs text-primary-foreground/60 leading-relaxed mb-4">
               <strong>AFFILIATE DISCLOSURE:</strong> For complete transparency and in compliance with regulations, we inform you that we may receive financial compensation when you click and purchase through partner links that we promote. This helps keep this website running.
+            </p>
+            <p className="text-xs text-primary-foreground/60 leading-relaxed">
+              Dr. Frank Shallenberger is a paid medical advisor for Advanced Bionutritionals. As an independent affiliate, I may earn a commission if you choose to purchase through the links on this page.
             </p>
           </div>
 
