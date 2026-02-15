@@ -67,6 +67,14 @@ const DoctorSection = () => {
             Watch Dr. Shallenberger's Presentation
           </a>
           </div>
+          <a
+            href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/VSL-V1.htm"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-secondary/80 hover:text-secondary underline text-sm mt-4 transition-colors"
+          >
+            Not sure yet? Click here to see how the 8 Essential Aminos work
+          </a>
         </div>
       </div>
     </section>
