@@ -39,7 +39,7 @@ const DoctorSection = () => {
         {/* CTA Button */}
         <div className="flex flex-col sm:flex-row justify-center gap-4 mt-12">
           <a
-            href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#aff=JohnnySilva1"
+            href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#Order"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-cta group"
@@ -52,7 +52,7 @@ const DoctorSection = () => {
               }
             }}
           >
-            View Exclusive Offer Now
+            View Exclusive Discount Packages
             <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
           </a>
           <a
