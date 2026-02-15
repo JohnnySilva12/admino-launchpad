@@ -37,7 +37,9 @@ const DoctorSection = () => {
         </div>
 
         {/* CTA Button */}
-        <div className="flex flex-col sm:flex-row justify-center gap-4 mt-12">
+        <div className="flex flex-col items-center mt-12">
+          <p className="text-lg text-secondary font-semibold mb-3">Ready to restore your muscle mass?</p>
+          <div className="flex flex-col sm:flex-row justify-center gap-4">
           <a
             href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#Order"
             target="_blank"
@@ -64,6 +66,7 @@ const DoctorSection = () => {
             <Play className="w-5 h-5 mr-2" />
             Watch Dr. Shallenberger's Presentation
           </a>
+          </div>
         </div>
       </div>
     </section>
