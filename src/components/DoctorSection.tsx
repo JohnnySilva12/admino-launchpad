@@ -68,7 +68,7 @@ const DoctorSection = () => {
           </a>
           </div>
           <a
-            href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/VSL-V1.htm"
+            href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#aff=JohnnySilva1"
             target="_blank"
             rel="noopener noreferrer"
             className="text-secondary/80 hover:text-secondary underline text-sm mt-4 transition-colors"
