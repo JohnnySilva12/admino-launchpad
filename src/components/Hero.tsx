@@ -80,8 +80,31 @@ const Hero = () => {
                     <td className="px-4 py-3 text-primary-foreground/70">Often causes bloating or gas</td>
                     <td className="px-4 py-3 font-semibold text-secondary">Gentle (Zero metabolic waste)</td>
                   </tr>
+                  <tr className="bg-white/10">
+                    <td className="px-4 py-3 font-semibold">Doctor Trusted</td>
+                    <td className="px-4 py-3 text-primary-foreground/70">Mass-produced generic</td>
+                    <td className="px-4 py-3 font-semibold text-secondary">Formulated by Dr. Shallenberger</td>
+                  </tr>
                 </tbody>
               </table>
+              <div className="flex justify-center mt-6">
+                <a
+                  href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#Order"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-cta group"
+                  onClick={() => {
+                    const w = window as typeof window & { gtag?: (...args: unknown[]) => void };
+                    if (w.gtag) {
+                      w.gtag('event', 'conversion', {
+                        'send_to': 'AW-17690076155/n9JUCIbO-98bEPvHpPNB'
+                      });
+                    }
+                  }}
+                >
+                  👉 Get the 99% Absorption Formula – Save Up to $40.20
+                </a>
+              </div>
             </div>
 
         </div>
