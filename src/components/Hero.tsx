@@ -31,7 +31,7 @@ const Hero = () => {
             </h2>
 
             <p className="text-xl md:text-2xl text-primary-foreground/80 mb-8 max-w-2xl mx-auto animate-fade-in-delay">
-              - Discover how an essential amino acid supplement can support your vitality and strength as you age.
+              Stop the cycle of muscle wasting. This fast-acting formula reaches your bloodstream in minutes, providing the essential building blocks your body can no longer get from food alone.
             </p>
 
             <div className="flex flex-wrap justify-center gap-6 mb-10 text-primary-foreground/90 animate-fade-in-delay">
