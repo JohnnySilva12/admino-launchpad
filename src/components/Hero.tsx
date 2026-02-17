@@ -49,18 +49,6 @@ const Hero = () => {
               </div>
             </div>
 
-            <div className="flex justify-center animate-fade-in-delay">
-              <button
-                onClick={() => {
-                  const doctorSection = document.querySelector('section:nth-of-type(2)');
-                  doctorSection?.scrollIntoView({ behavior: 'smooth' });
-                }}
-                className="btn-cta group"
-              >
-                Read Below
-                <ChevronDown className="w-5 h-5 ml-2 group-hover:translate-y-1 transition-transform" />
-              </button>
-            </div>
         </div>
       </div>
     </section>
