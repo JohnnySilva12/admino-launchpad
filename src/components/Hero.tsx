@@ -20,9 +20,7 @@ const Hero = () => {
       <div className="absolute inset-0 bg-black/60" style={{ WebkitBackfaceVisibility: 'hidden' }} />
       <div className="container mx-auto px-4 py-20 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
-            <p className="text-sm text-white mb-8 animate-fade-in">
-              - Please note that some of the links on this website are affiliate links and we earn a commission if you choose to make a purchase, with zero additional cost for you.
-            </p>
+
 
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-primary-foreground mb-4 leading-tight animate-fade-in">
               <span className="text-gradient-gold">Dr. Frank Shallenberger's Breakthrough: The Only Essential Amino Acid Formula Designed to Stop Age-Related Muscle Loss</span>
