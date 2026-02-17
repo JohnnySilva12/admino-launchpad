@@ -49,6 +49,41 @@ const Hero = () => {
               </div>
             </div>
 
+            {/* Comparison Table */}
+            <div className="mt-12 w-full max-w-3xl mx-auto animate-fade-in-delay overflow-x-auto">
+              <table className="w-full text-left border-collapse">
+                <thead>
+                  <tr className="bg-white/10 backdrop-blur-sm">
+                    <th className="px-4 py-3 text-sm md:text-base font-bold text-primary-foreground border-b border-white/20">Feature</th>
+                    <th className="px-4 py-3 text-sm md:text-base font-bold text-primary-foreground border-b border-white/20">Common Protein & BCAAs</th>
+                    <th className="px-4 py-3 text-sm md:text-base font-bold text-secondary border-b border-white/20">Advanced Amino Formula</th>
+                  </tr>
+                </thead>
+                <tbody className="text-primary-foreground/90 text-sm md:text-base">
+                  <tr className="border-b border-white/10">
+                    <td className="px-4 py-3 font-semibold">Muscle Recovery</td>
+                    <td className="px-4 py-3 text-primary-foreground/70">Partial (Missing key building blocks)</td>
+                    <td className="px-4 py-3 font-semibold text-secondary">Complete (All 8 Essential Aminos)</td>
+                  </tr>
+                  <tr className="border-b border-white/10 bg-white/5">
+                    <td className="px-4 py-3 font-semibold">Body Absorption</td>
+                    <td className="px-4 py-3 text-primary-foreground/70">Low (Mostly wasted as nitrogen)</td>
+                    <td className="px-4 py-3 font-semibold text-secondary">99% Utilization (Perfect Ratio)</td>
+                  </tr>
+                  <tr className="border-b border-white/10">
+                    <td className="px-4 py-3 font-semibold">Speed of Action</td>
+                    <td className="px-4 py-3 text-primary-foreground/70">Slow (2–4 hours for digestion)</td>
+                    <td className="px-4 py-3 font-semibold text-secondary">Rapid (Into muscles in 23 mins)</td>
+                  </tr>
+                  <tr className="border-b border-white/10 bg-white/5">
+                    <td className="px-4 py-3 font-semibold">Digestive Comfort</td>
+                    <td className="px-4 py-3 text-primary-foreground/70">Often causes bloating or gas</td>
+                    <td className="px-4 py-3 font-semibold text-secondary">Gentle (Zero metabolic waste)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
         </div>
       </div>
     </section>
