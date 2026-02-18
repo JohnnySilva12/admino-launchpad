@@ -16,7 +16,7 @@ const DoctorSection = () => {
 
       <div className="container mx-auto px-4 relative z-10">
         <h2 className="text-3xl md:text-5xl font-bold text-center mb-16">
-          <span className="text-gradient-gold">Meet Dr. Frank Shallenberger</span>
+          <span className="text-gradient-gold">Meet the Visionary Behind the Formula</span>
         </h2>
         <div className="grid md:grid-cols-2 gap-12 items-center max-w-5xl mx-auto">
           <div>
