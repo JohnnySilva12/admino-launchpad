@@ -56,6 +56,14 @@ const DoctorSection = () => {
             Claim Dr. Shallenberger Formula Today
             <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
           </a>
+          <a
+            href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#aff=JohnnySilva1"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-secondary/80 hover:text-secondary underline text-sm mt-4 transition-colors"
+          >
+            Not sure yet? Check how the 8 essential amino acids work
+          </a>
         </div>
       </div>
     </section>
