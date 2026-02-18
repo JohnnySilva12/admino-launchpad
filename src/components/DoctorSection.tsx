@@ -39,7 +39,6 @@ const DoctorSection = () => {
         {/* CTA Button */}
         <div className="flex flex-col items-center mt-12">
           <p className="text-lg text-secondary font-semibold mb-3">Ready to restore your muscle mass?</p>
-          <div className="flex flex-col sm:flex-row justify-center gap-4">
           <a
             href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm"
             target="_blank"
@@ -56,24 +55,6 @@ const DoctorSection = () => {
           >
             Claim Dr. Shallenberger Formula Today
             <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
-          </a>
-          <a
-            href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/VSL-V1.htm"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center justify-center px-8 py-4 text-lg font-semibold rounded-full border-2 border-secondary text-secondary hover:bg-secondary hover:text-secondary-foreground transition-all duration-300 group"
-          >
-            <Play className="w-5 h-5 mr-2" />
-            Watch Dr. Shallenberger's Presentation
-          </a>
-          </div>
-          <a
-            href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#aff=JohnnySilva1"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-secondary/80 hover:text-secondary underline text-sm mt-4 transition-colors"
-          >
-            Not sure yet? Click here to see how the 8 Essential Aminos work
           </a>
         </div>
       </div>
