@@ -23,6 +23,9 @@ const DoctorSection = () => {
             <p className="text-lg md:text-xl text-primary-foreground/80 leading-relaxed">
               Dr. Frank Shallenberger, M.D has been a pioneer in anti-aging and regenerative medicine for over 40 years. As the clinical director of the Nevada Center for Alternative & Anti-Aging Medicine, he realized that his senior patients weren't eating enough—but because they weren't absorbing enough.
             </p>
+            <p className="text-lg md:text-xl text-primary-foreground/80 leading-relaxed mt-6">
+              This led him to develop the <span className="text-gradient-gold font-semibold">Advanced Amino Formula</span>: a precise "Master Ratio" designed to bypass digestion and go straight to the muscles. Today, his breakthrough is the gold standard for those who refuse to let age dictate their strength.
+            </p>
           </div>
           <div className="flex justify-center">
             <img
