@@ -41,7 +41,7 @@ const DoctorSection = () => {
           <p className="text-lg text-secondary font-semibold mb-3">Ready to restore your muscle mass?</p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
           <a
-            href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#Order"
+            href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-cta group"
@@ -54,7 +54,7 @@ const DoctorSection = () => {
               }
             }}
           >
-            View Exclusive Discount Packages
+            Claim Dr. Shallenberger Formula Today
             <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
           </a>
           <a
