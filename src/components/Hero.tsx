@@ -51,11 +51,11 @@ const Hero = () => {
           </div>
 
           {/* Right - Product Image */}
-          <div className="flex justify-center animate-fade-in-delay">
+          <div className="flex justify-center animate-fade-in-delay group/bottle cursor-pointer">
             <img
               src={productBottle}
               alt="Advanced Amino Formula bottle"
-              className="w-full max-w-sm drop-shadow-2xl"
+              className="w-full max-w-sm drop-shadow-2xl transition-all duration-500 ease-out animate-float group-hover/bottle:scale-110 group-hover/bottle:drop-shadow-[0_20px_40px_rgba(212,175,55,0.4)] group-hover/bottle:-translate-y-3"
             />
           </div>
         </div>
