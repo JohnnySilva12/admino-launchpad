@@ -1,16 +1,10 @@
 import { ArrowRight } from "lucide-react";
-import heroBackground from "@/assets/hero-background.webp";
+
 import moneyBackBadge from "@/assets/money-back-badge.png";
 
 const GuaranteeSection = () => {
   return (
-    <section className="relative py-20 overflow-hidden">
-      <img
-        src={heroBackground}
-        alt=""
-        aria-hidden="true"
-        className="absolute inset-0 w-full h-full object-cover"
-      />
+    <section className="relative py-20 overflow-hidden bg-black/90">
       <div className="absolute inset-0 bg-black/70" />
       <div className="container mx-auto px-4 max-w-4xl relative z-10">
         <div
