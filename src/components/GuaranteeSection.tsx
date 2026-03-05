@@ -34,8 +34,11 @@ const GuaranteeSection = () => {
                 Your Investment is Fully Protected: The 90-Day "Feel the Difference" Guarantee
               </span>
             </h2>
-            <p className="text-lg md:text-xl text-primary-foreground/80 leading-relaxed mb-10">
+            <p className="text-lg md:text-xl text-primary-foreground/80 leading-relaxed mb-6">
               Dr. Shallenberger is so confident in the Advanced Amino Formula that he's taking all the risk on himself. You have a full 90 days to experience the surge in energy and renewed strength. If you aren't 100% satisfied, simply send back the bottles (even if empty!) for a full, courteous refund. No questions asked.
+            </p>
+            <p className="text-base md:text-lg text-primary-foreground/90 leading-relaxed mb-10 font-semibold italic" style={{ color: "hsl(42 85% 55%)" }}>
+              ⚠️ Due to high demand, stock is critically low. Click below to secure your supply and activate your 90-Day Money-Back Guarantee before this batch sells out.
             </p>
             <a
               href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm#Order"
