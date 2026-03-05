@@ -1,5 +1,5 @@
 import { ArrowRight } from "lucide-react";
-import heroBackground from "@/assets/hero-background.webp";
+
 import moneyBackBadge from "@/assets/money-back-badge.png";
 
 const GuaranteeSection = () => {
