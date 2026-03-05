@@ -11,9 +11,16 @@ const GuaranteeSection = () => {
         aria-hidden="true"
         className="absolute inset-0 w-full h-full object-cover"
       />
-      <div className="absolute inset-0 bg-black/60" />
-      <div className="container mx-auto px-4 max-w-5xl relative z-10">
-        <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+      <div className="absolute inset-0 bg-black/70" />
+      <div className="container mx-auto px-4 max-w-4xl relative z-10">
+        <div
+          className="rounded-2xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-8 md:gap-12"
+          style={{
+            background: "hsl(var(--primary-foreground) / 0.06)",
+            border: "2px solid hsl(42 85% 55% / 0.45)",
+            boxShadow: "0 0 40px hsl(42 85% 55% / 0.12), inset 0 1px 0 hsl(42 85% 55% / 0.1)",
+          }}
+        >
           <div className="flex-shrink-0">
             <img
               src={moneyBackBadge}
