@@ -34,19 +34,48 @@ const FAQSection = () => {
       />
       <div className="absolute inset-0 bg-black/75" />
       <div className="container mx-auto px-4 max-w-3xl relative z-10">
-        <h2 className="text-3xl md:text-5xl font-bold text-center mb-12">
+        <h2 className="text-3xl md:text-5xl font-bold text-center mb-14">
           <span className="text-gradient-gold">Frequently Asked Questions</span>
         </h2>
-        <div className="space-y-8">
+        <div className="space-y-6">
           {faqs.map((faq, i) => (
-            <div key={i}>
-              <p className="text-lg md:text-xl font-bold text-primary-foreground mb-2">
-                Q: {faq.q}
-              </p>
-              <p
-                className="text-lg text-primary-foreground/80 leading-relaxed"
-                dangerouslySetInnerHTML={{ __html: `<strong>A:</strong> ${faq.a}` }}
-              />
+            <div
+              key={i}
+              className="rounded-2xl overflow-hidden"
+              style={{
+                background: "hsl(var(--primary-foreground) / 0.06)",
+                border: "1px solid hsl(42 85% 55% / 0.2)",
+              }}
+            >
+              {/* Question */}
+              <div
+                className="px-6 py-4 flex items-start gap-3"
+                style={{
+                  borderBottom: "1px solid hsl(42 85% 55% / 0.15)",
+                  background: "hsl(42 85% 55% / 0.08)",
+                }}
+              >
+                <span
+                  className="text-gradient-gold font-bold text-lg mt-0.5 shrink-0"
+                  style={{ fontFamily: "'Playfair Display', serif" }}
+                >
+                  Q:
+                </span>
+                <p
+                  className="text-lg md:text-xl font-bold text-gradient-gold"
+                  style={{ fontFamily: "'Playfair Display', serif" }}
+                >
+                  {faq.q}
+                </p>
+              </div>
+              {/* Answer */}
+              <div className="px-6 py-5 flex items-start gap-3">
+                <span className="font-bold text-secondary text-lg mt-0.5 shrink-0">A:</span>
+                <p
+                  className="text-base md:text-lg text-primary-foreground/85 leading-relaxed"
+                  dangerouslySetInnerHTML={{ __html: faq.a }}
+                />
+              </div>
             </div>
           ))}
         </div>
