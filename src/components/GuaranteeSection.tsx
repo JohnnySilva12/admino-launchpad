@@ -25,7 +25,7 @@ const GuaranteeSection = () => {
             <img
               src={moneyBackBadge}
               alt="100% Money Back Guaranteed"
-              className="w-36 md:w-48 drop-shadow-2xl transition-transform duration-300 hover:scale-110 hover:drop-shadow-[0_0_25px_rgba(218,165,32,0.5)] cursor-pointer"
+              className="w-36 md:w-48 drop-shadow-2xl transition-transform duration-300 hover:scale-110 hover:drop-shadow-[0_0_25px_rgba(218,165,32,0.5)] cursor-pointer mix-blend-screen"
             />
           </div>
           <div className="text-center md:text-left flex-1">
