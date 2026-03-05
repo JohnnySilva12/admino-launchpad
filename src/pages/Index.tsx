@@ -9,8 +9,8 @@ const Index = () => {
     <main className="min-h-screen">
       <Hero />
       <DoctorSection />
-      <FAQSection />
       <GuaranteeSection />
+      <FAQSection />
       <Footer />
     </main>
   );
