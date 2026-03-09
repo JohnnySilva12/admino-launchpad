@@ -23,15 +23,11 @@ const Hero = () => {
           {/* Left - Content */}
           <div className="text-center md:text-left">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground mb-4 leading-tight animate-fade-in">
-              <span className="text-gradient-gold">Dr. Frank Shallenberger's Breakthrough: The Only Essential Amino Acid Formula Designed to Stop Age-Related Muscle Loss</span>
+              <span className="text-gradient-gold">Clinically Proven Amino Acid Support for Sarcopenia</span>
             </h1>
 
-            <h2 className="text-2xl md:text-3xl font-semibold text-primary-foreground/90 mb-6 animate-fade-in">
-              A Natural Alternative for Your Well-being
-            </h2>
-
             <p className="text-xl md:text-2xl text-primary-foreground/80 mb-8 max-w-2xl animate-fade-in-delay">
-              Stop the cycle of muscle wasting. This fast-acting formula reaches your bloodstream in minutes, providing the essential building blocks your body can no longer get from food alone.
+              A medical-grade formula that provides the essential nutrients your body can no longer absorb from food alone. Backed by science, guaranteed by results.
             </p>
 
             <div className="flex flex-wrap justify-center md:justify-start gap-6 mb-10 text-primary-foreground/90 animate-fade-in-delay">
