@@ -14,6 +14,7 @@ const WhySection = () => {
         <p className="text-lg md:text-xl text-primary-foreground/85 leading-relaxed mt-4">
           <span className="font-semibold text-secondary">— Reversing Muscle Atrophy:</span> We provide the precise fuel your body needs to stop the wasting cycle and trigger regrowth.
         </p>
+      </div>
     </section>
   );
 };
