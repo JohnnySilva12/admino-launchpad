@@ -1,4 +1,5 @@
 import Hero from "@/components/Hero";
+import WhySection from "@/components/WhySection";
 import FAQSection from "@/components/FAQSection";
 import GuaranteeSection from "@/components/GuaranteeSection";
 import Footer from "@/components/Footer";
@@ -8,6 +9,9 @@ const Index = () => {
   return (
     <main className="min-h-screen">
       <Hero />
+      <ScrollReveal>
+        <WhySection />
+      </ScrollReveal>
       <ScrollReveal>
         <GuaranteeSection />
       </ScrollReveal>
