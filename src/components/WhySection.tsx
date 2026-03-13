@@ -14,6 +14,12 @@ const WhySection = () => {
         <p className="text-lg md:text-xl text-primary-foreground/85 leading-relaxed mt-4">
           <span className="font-semibold text-secondary">— Reversing Muscle Atrophy:</span> We provide the precise fuel your body needs to stop the wasting cycle and trigger regrowth.
         </p>
+        <p className="text-lg md:text-xl text-primary-foreground/85 leading-relaxed mt-4">
+          <span className="font-semibold text-secondary">— Restoring Your Independence:</span> Our goal is not just "gym strength" — it is giving you the power to handle daily activities, such as walking, climbing stairs and staying active on your own.
+        </p>
+        <p className="text-lg md:text-xl text-primary-foreground/85 leading-relaxed mt-4">
+          <span className="font-semibold text-secondary">— Doctor-Formulated:</span> Developed by Dr. Frank Shallenberger, based on decades of specialized clinical practice in regenerative medicine.
+        </p>
       </div>
     </section>
   );
