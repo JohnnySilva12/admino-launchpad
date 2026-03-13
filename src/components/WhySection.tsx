@@ -1,4 +1,5 @@
 import { CheckCircle } from "lucide-react";
+import heroBackground from "@/assets/hero-background.webp";
 
 const benefits = [
   {
