@@ -22,8 +22,14 @@ const benefits = [
 
 const WhySection = () => {
   return (
-    <section className="py-20 bg-primary text-primary-foreground">
-      <div className="container mx-auto px-4 max-w-4xl">
+    <section className="relative py-20 overflow-hidden">
+      <img
+        src={heroBackground}
+        alt=""
+        aria-hidden="true"
+        className="absolute inset-0 w-full h-full object-cover"
+      />
+      <div className="absolute inset-0 bg-black/70" />
         <h2 className="text-3xl md:text-5xl font-bold text-center mb-10">
           <span className="text-gradient-gold">Why Does Your Muscle Mass Keep Declining</span>
         </h2>
