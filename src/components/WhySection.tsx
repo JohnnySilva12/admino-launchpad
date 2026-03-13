@@ -6,7 +6,10 @@ const WhySection = () => {
           <span className="text-gradient-gold">Why Does Your Muscle Mass Keep Declining</span>
         </h2>
         <p className="text-lg md:text-xl text-primary-foreground/85 leading-relaxed text-center">
-          Many common supplements fail to halt muscle atrophy because your body can no longer process standard proteins as efficiently as before. Advanced Amino Formula acts differently.
+          Many common supplements fail to halt muscle atrophy because your body can no longer process standard proteins as efficiently as before. <span className="text-gradient-gold font-bold">Advanced Amino Formula</span> acts differently:
+        </p>
+        <p className="text-lg md:text-xl text-primary-foreground/85 leading-relaxed mt-6">
+          <span className="font-semibold text-secondary">— 99% Absorption Rate:</span> Unlike dietary proteins, our amino acids are delivered directly to your muscles, bypassing ineffective digestive processes.
         </p>
       </div>
     </section>
