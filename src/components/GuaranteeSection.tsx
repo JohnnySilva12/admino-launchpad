@@ -21,13 +21,18 @@ const GuaranteeSection = () => {
             boxShadow: "0 0 40px hsl(42 85% 55% / 0.12), inset 0 1px 0 hsl(42 85% 55% / 0.1)",
           }}
         >
-          <div className="flex-shrink-0">
+          <a
+            href="https://www.advancedbionutritionals.com/DS24/Advanced-Amino/Muscle-Mass-Loss/HD.htm?aff=JohnnySilva1#Guarantee"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex-shrink-0"
+          >
             <img
               src={moneyBackBadge}
               alt="100% Money Back Guaranteed"
               className="w-36 md:w-48 drop-shadow-2xl transition-transform duration-300 hover:scale-110 hover:drop-shadow-[0_0_25px_rgba(218,165,32,0.5)] cursor-pointer"
             />
-          </div>
+          </a>
           <div className="text-center md:text-left flex-1">
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
               <span className="text-gradient-gold">
